@@ -161,6 +161,17 @@ function LandingPage() {
             badge="Premium"
           />
           <FeatureCard
+            icon="🔔"
+            title="Reminders"
+            description="Pin sticky reminders at the top of your daily Plan — things like 'study group at 4pm' or 'print permission slip.' They stay visible until you remove them."
+          />
+          <FeatureCard
+            icon="🕐"
+            title="Schedule a Work Time"
+            description="Assign a specific day and start time to each assignment in your plan. Know exactly when you're sitting down to do each one — no guessing, no last-minute scramble."
+            badge="Premium"
+          />
+          <FeatureCard
             icon="⚠️"
             title="Missing Work Tracker"
             description="Automatically flags overdue assignments so nothing slips through the cracks."
@@ -181,6 +192,7 @@ function LandingPage() {
             <ul className="space-y-2 text-sm text-slate-600 mb-6">
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Manual assignment entry</li>
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Today&apos;s Plan</li>
+              <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Reminders section</li>
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Missing work tracker</li>
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Dashboard overview</li>
             </ul>
@@ -207,6 +219,7 @@ function LandingPage() {
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Calendar feed syncing (Canvas, Schoology…)</li>
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Time estimation per task</li>
               <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Total daily workload calculator</li>
+              <li className="flex gap-2"><span className="text-green-500 font-bold">✓</span> Schedule a specific start time per assignment</li>
             </ul>
             <Link
               href="/upgrade"
