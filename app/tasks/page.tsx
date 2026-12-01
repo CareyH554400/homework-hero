@@ -1,6 +1,6 @@
 import { getSupabaseServer } from "@/lib/supabase/server";
 import { addTask } from "@/lib/actions";
-import { TaskCard } from "../components";
+import { TaskList } from "./TaskList";
 
 export default async function TasksPage({ searchParams }: { searchParams: { filter?: string; q?: string } }) {
   const supabase = getSupabaseServer();
@@ -60,10 +60,7 @@ export default async function TasksPage({ searchParams }: { searchParams: { filt
         <input name="q" defaultValue={q} placeholder="Search tasks..." className="w-full border border-slate-300 rounded px-3 py-2" />
       </form>
 
-      <div className="space-y-2">
-        {(tasks || []).length === 0 && <p className="text-slate-500 text-sm">No tasks here. Add one above or connect a calendar in Settings.</p>}
-        {(tasks || []).map((t: any) => <TaskCard key={t.id} task={t} />)}
-      </div>
+      <TaskList tasks={(tasks || []) as any} />
     </div>
   );
 }
